@@ -88,6 +88,12 @@ amc/ams.amc_node_list
 amc/ams.amc_node_remove
 amc/ams.amc_node_set
 amc/ams.amc_node_show
+amc/ams.amc_project
+amc/ams.amc_project_create
+amc/ams.amc_project_delete
+amc/ams.amc_project_list
+amc/ams.amc_project_set
+amc/ams.amc_project_show
 amc/ams.amc_publish
 amc/ams.amc_remote
 amc/ams.amc_remote_add
