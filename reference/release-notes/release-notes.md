@@ -27,9 +27,9 @@ Target dates for upcoming releases are not final and may vary depending on facto
 
 | Target date | Version | Planned updates |
 |----|----|----|
-| December 16, 2026 | Anbox Cloud 1.31.1 | Android security updates<br/>Bug fixes |
-| January 27, 2027 | Anbox Cloud 1.31.2 | Android security updates<br/>Bug fixes |
-| February 24, 2027 | Anbox Cloud 1.31.3 | Android security updates<br/>Bug fixes |
+| January 27, 2027 | Anbox Cloud 1.31.1 | Android security updates<br/>Bug fixes |
+| February 24, 2027 | Anbox Cloud 1.31.2 | Android security updates<br/>Bug fixes |
+| March 24, 2027 | Anbox Cloud 1.32.0 | New features<br/>Android security updates<br/>Bug fixes |
 
 (release-and-support-policy)=
 ## Release and support policy
